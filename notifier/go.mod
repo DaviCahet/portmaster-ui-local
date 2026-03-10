@@ -8,10 +8,10 @@ require (
 	github.com/dhaavi/go-notify v0.0.0-20190209221809-c404b1f22435
 	github.com/safing/portbase v0.14.2
 	github.com/tevino/abool v1.2.0
-	golang.org/x/text v0.3.7
+	golang.org/x/text v0.16.0
 )
 
-require golang.org/x/image v0.0.0-20220413100746-70e8d0d3baa9
+require golang.org/x/image v0.18.0
 
 require (
 	github.com/fxamacker/cbor/v2 v2.4.0 // indirect
@@ -29,6 +29,6 @@ require (
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/yusufpapurcu/wmi v1.2.2 // indirect
-	golang.org/x/sys v0.0.0-20220503163025-988cb79eb6c6 // indirect
-	gopkg.in/yaml.v3 v3.0.0-20210107192922-496545a6307b // indirect
+	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
